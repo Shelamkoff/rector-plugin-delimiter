@@ -8,10 +8,10 @@ const ICON = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" vie
 /**
  * Create the immutable Delimiter v2 definition.
  * @param {{injectStyles?: boolean, css?: string}} [config]
- * @returns {import('../../plugin-kit/types').BlockPluginDefinition<Record<string, never>>}
+ * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<Record<string, never>>}
  */
 export function createDelimiterPlugin(config = {}) {
-  return Object.freeze(/** @satisfies {import('../../plugin-kit/types').BlockPluginDefinition<Record<string, never>>} */ ({
+  return Object.freeze(/** @satisfies {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<Record<string, never>>} */ ({
     type: 'delimiter',
     label: Object.freeze({ key: 'title', fallback: 'Delimiter' }),
     icon: ICON,
