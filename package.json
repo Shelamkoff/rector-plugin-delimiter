@@ -33,5 +33,12 @@
   },
   "dependencies": {
     "@shelamkoff/rector-model": "2.0.1"
+  },
+  "devDependencies": {
+    "@shelamkoff/rector-core": "2.0.1",
+    "jsdom": "27.4.0"
+  },
+  "scripts": {
+    "test": "cd tests && node --test"
   }
 }
